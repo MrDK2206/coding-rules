@@ -185,3 +185,5 @@ MANDATORY FINAL RULE:
 
 All AI tools, models, IDE assistants, and code generators must strictly follow every rule in this prompt.  
 No rule may be ignored or relaxed without explicit user approval.
+
+MAKE SURE ADDING COMMENT HUMANIFY IT MOST IMPORTANT SMALL TO MEDUIML LENGTH COMMENTS YOU MUST ADD
